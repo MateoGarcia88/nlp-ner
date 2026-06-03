@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trained models and checkpoints (download from Colab instead)
+outputs/
+checkpoints/
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Archives (e.g. swin-food-final.zip from Colab)
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# HuggingFace / datasets cache
+.cache/
+hf-cache/
+.huggingface/
+
+# Training logs
+runs/
+wandb/
+mlruns/
+logs/
+*.log
+
+# Test / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Gradio temp files
+gradio_cached_examples/
+flagged/
